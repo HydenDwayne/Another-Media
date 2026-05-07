@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<meta name="theme-color" content="#0b0b0c" />
+<title>Another Media — Creative Video Agency for Modern Brands</title>
+<meta name="description" content="Another Media is a creative agency producing premium video, brand films, and performance content for ambitious brands. Studios in Los Angeles, serving worldwide." />
+<meta name="keywords" content="creative agency, video production, brand films, content studio, Los Angeles video agency, performance creative" />
+<meta name="author" content="Another Media" />
+<link rel="canonical" href="https://anothermedia.example/" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Another Media — Creative Video Agency" />
+<meta property="og:description" content="Premium video, brand films, and performance content for ambitious brands." />
+<meta property="og:url" content="https://anothermedia.example/" />
+<meta property="og:site_name" content="Another Media" />
+<meta property="og:image" content="https://images.unsplash.com/photo-1492724441997-5dc865305da7?w=1600" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Another Media — Creative Video Agency" />
+<meta name="twitter:description" content="Premium video, brand films, and performance content." />
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1492724441997-5dc865305da7?w=1600" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+
+<!-- Local Business Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Another Media",
+  "image": "https://images.unsplash.com/photo-1492724441997-5dc865305da7?w=1600",
+  "@id": "https://anothermedia.example/",
+  "url": "https://anothermedia.example/",
+  "telephone": "+1-323-555-0142",
+  "priceRange": "$$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1242 N Highland Ave",
+    "addressLocality": "Los Angeles",
+    "addressRegion": "CA",
+    "postalCode": "90038",
+    "addressCountry": "US"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 34.0928, "longitude": -118.3387 },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+    "opens": "09:00", "closes": "19:00"
+  }],
+  "sameAs": [
+    "https://www.instagram.com/",
+    "https://vimeo.com/",
+    "https://www.linkedin.com/"
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- Loader -->
+<div class="loader" id="loader">
+  <div class="loader__bar"></div>
+  <div class="loader__name">ANOTHER MEDIA</div>
+</div>
+
+<!-- Cursor -->
+<div class="cursor" id="cursor" aria-hidden="true"></div>
+
+<!-- Nav -->
+<header class="nav" id="nav">
+  <a href="#top" class="nav__logo" aria-label="Another Media home">
+    <span class="dot"></span> Another Media
+  </a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="#work">Work</a>
+    <a href="#services">Services</a>
+    <a href="#results">Results</a>
+    <a href="#studio">Studio</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a href="#contact" class="nav__cta">Start a project →</a>
+  <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+</header>
+
+<!-- Mobile menu -->
+<div class="menu" id="menu" aria-hidden="true">
+  <a href="#work">Work</a>
+  <a href="#services">Services</a>
+  <a href="#results">Results</a>
+  <a href="#studio">Studio</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <video class="hero__video" autoplay muted loop playsinline preload="metadata"
+    poster="https://images.unsplash.com/photo-1492724441997-5dc865305da7?w=1600&q=70">
+    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4" />
+  </video>
+  <div class="hero__overlay"></div>
+
+  <div class="hero__content">
+    <p class="eyebrow reveal"><span>(01)</span> Creative agency · Los Angeles</p>
+    <h1 class="hero__title">
+      <span class="line reveal">We build films,</span>
+      <span class="line reveal">brands &amp; <em>worlds</em></span>
+      <span class="line reveal">that actually move.</span>
+    </h1>
+    <div class="hero__meta">
+      <p class="reveal">A creative studio producing premium video, brand systems, and performance content for category-defining companies.</p>
+      <a href="#work" class="btn reveal">
+        <span>See selected work</span>
+        <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <div class="hero__bottom">
+    <div class="ticker"><span>Now booking Q3 · 2026</span><span>·</span><span>LA / NYC / Remote</span><span>·</span><span>Scroll</span></div>
+  </div>
+</section>
+
+<!-- MARQUEE / CLIENTS -->
+<section class="clients" aria-label="Trusted by">
+  <div class="marquee">
+    <div class="marquee__track">
+      <span>Nike</span><span>·</span><span>A24</span><span>·</span><span>Patagonia</span><span>·</span>
+      <span>Linear</span><span>·</span><span>Aesop</span><span>·</span><span>Notion</span><span>·</span>
+      <span>Arc'teryx</span><span>·</span><span>Vercel</span><span>·</span><span>On Running</span><span>·</span>
+      <span>Stripe</span><span>·</span><span>Off-White</span><span>·</span><span>Spotify</span><span>·</span>
+      <!-- duplicate for seamless loop -->
+      <span>Nike</span><span>·</span><span>A24</span><span>·</span><span>Patagonia</span><span>·</span>
+      <span>Linear</span><span>·</span><span>Aesop</span><span>·</span><span>Notion</span><span>·</span>
+      <span>Arc'teryx</span><span>·</span><span>Vercel</span><span>·</span><span>On Running</span><span>·</span>
+      <span>Stripe</span><span>·</span><span>Off-White</span><span>·</span><span>Spotify</span><span>·</span>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO STATEMENT -->
+<section class="intro section">
+  <p class="eyebrow reveal"><span>(02)</span> What we do</p>
+  <h2 class="big reveal">
+    A full-service studio for brands that take craft seriously —
+    <em>direction, production, post,</em> and the strategy that ties it all together.
+  </h2>
+</section>
+
+<!-- WORK GRID -->
+<section class="work section" id="work">
+  <header class="section__head">
+    <p class="eyebrow reveal"><span>(03)</span> Selected work</p>
+    <h2 class="reveal">Recent films &amp; campaigns</h2>
+  </header>
+
+  <div class="work__grid">
+    <!-- Cards: data-video lazy loads on hover/intersect -->
+    <article class="case reveal" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4">
+      <div class="case__media">
+        <img src="https://images.unsplash.com/photo-1518929458119-e5bf444c30f4?w=1200&q=70" alt="Brand film for a running brand" loading="lazy" />
+        <video muted loop playsinline preload="none"></video>
+      </div>
+      <div class="case__meta">
+        <span class="case__client">On Running</span>
+        <h3>Cloudmonster — Run with the Sky</h3>
+        <span class="case__tag">Brand Film · 02:14</span>
+      </div>
+    </article>
+
+    <article class="case reveal" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4">
+      <div class="case__media">
+        <img src="https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=1200&q=70" alt="Architectural product launch" loading="lazy" />
+        <video muted loop playsinline preload="none"></video>
+      </div>
+      <div class="case__meta">
+        <span class="case__client">Linear</span>
+        <h3>The new standard for software</h3>
+        <span class="case__tag">Product Launch · 01:38</span>
+      </div>
+    </article>
+
+    <article class="case reveal" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4">
+      <div class="case__media">
+        <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?w=1200&q=70" alt="Outdoor lifestyle campaign" loading="lazy" />
+        <video muted loop playsinline preload="none"></video>
+      </div>
+      <div class="case__meta">
+        <span class="case__client">Patagonia</span>
+        <h3>Cold Lines — A Winter Anthology</h3>
+        <span class="case__tag">Documentary · 09:02</span>
+      </div>
+    </article>
+
+    <article class="case reveal" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4">
+      <div class="case__media">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=1200&q=70" alt="Cinema campaign" loading="lazy" />
+        <video muted loop playsinline preload="none"></video>
+      </div>
+      <div class="case__meta">
+        <span class="case__client">A24</span>
+        <h3>Title sequence — Marfa</h3>
+        <span class="case__tag">Title Design · 00:58</span>
+      </div>
+    </article>
+
+    <article class="case reveal" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4">
+      <div class="case__media">
+        <img src="https://images.unsplash.com/photo-1503602642458-232111445657?w=1200&q=70" alt="Automotive performance content" loading="lazy" />
+        <video muted loop playsinline preload="none"></video>
+      </div>
+      <div class="case__meta">
+        <span class="case__client">Polestar</span>
+        <h3>Quiet Performance</h3>
+        <span class="case__tag">Performance · 00:30</span>
+      </div>
+    </article>
+
+    <article class="case reveal" data-video="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4">
+      <div class="case__media">
+        <img src="https://images.unsplash.com/photo-1520975916090-3105956dac38?w=1200&q=70" alt="Beauty editorial" loading="lazy" />
+        <video muted loop playsinline preload="none"></video>
+      </div>
+      <div class="case__meta">
+        <span class="case__client">Aesop</span>
+        <h3>Resurrection — Editorial</h3>
+        <span class="case__tag">Editorial · 01:12</span>
+      </div>
+    </article>
+  </div>
+
+  <div class="work__more reveal">
+    <a href="#contact" class="btn ghost">View full archive →</a>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services section" id="services">
+  <header class="section__head">
+    <p class="eyebrow reveal"><span>(04)</span> Capabilities</p>
+    <h2 class="reveal">Built end-to-end, in-house.</h2>
+  </header>
+
+  <ul class="services__list">
+    <li class="reveal">
+      <span class="num">01</span>
+      <h3>Brand Films</h3>
+      <p>Anthems, manifestos, and stories that define how the world sees you.</p>
+      <span class="tag">Direction · Production · Post</span>
+    </li>
+    <li class="reveal">
+      <span class="num">02</span>
+      <h3>Performance Content</h3>
+      <p>Modular video systems engineered for paid social, retention, and CRO.</p>
+      <span class="tag">Strategy · Production · Iteration</span>
+    </li>
+    <li class="reveal">
+      <span class="num">03</span>
+      <h3>Brand Identity</h3>
+      <p>Visual systems, motion language, and guidelines that travel across every surface.</p>
+      <span class="tag">Identity · Motion · Systems</span>
+    </li>
+    <li class="reveal">
+      <span class="num">04</span>
+      <h3>Product Launches</h3>
+      <p>End-to-end campaigns — from teaser to keynote film to the post-launch echo.</p>
+      <span class="tag">Concept · Film · Rollout</span>
+    </li>
+  </ul>
+</section>
+
+<!-- RESULTS / STATS -->
+<section class="results section" id="results">
+  <header class="section__head">
+    <p class="eyebrow reveal"><span>(05)</span> Results</p>
+    <h2 class="reveal">Work that moves numbers.</h2>
+  </header>
+
+  <div class="stats">
+    <div class="stat reveal"><span class="stat__num" data-count="312">0</span><span class="stat__sym">M+</span><p>Organic views generated for client campaigns in 2025.</p></div>
+    <div class="stat reveal"><span class="stat__num" data-count="47">0</span><span class="stat__sym">%</span><p>Average lift in paid-social CTR after switching to our content systems.</p></div>
+    <div class="stat reveal"><span class="stat__num" data-count="120">0</span><span class="stat__sym">+</span><p>Films, campaigns, and identities shipped since 2019.</p></div>
+    <div class="stat reveal"><span class="stat__num" data-count="9">0</span><span class="stat__sym">x</span><p>Average ROAS uplift across e-commerce performance accounts.</p></div>
+  </div>
+
+  <div class="quotes">
+    <figure class="quote reveal">
+      <blockquote>"They don't just make films — they think like a brand team. The work compounded for months."</blockquote>
+      <figcaption>— Mara Lin, Brand Director · On Running</figcaption>
+    </figure>
+    <figure class="quote reveal">
+      <blockquote>"The most thoughtful studio we've worked with. Quietly raised the bar for everything we ship."</blockquote>
+      <figcaption>— Daniel Kovacs, CMO · Linear</figcaption>
+    </figure>
+    <figure class="quote reveal">
+      <blockquote>"Premium taste, operator brain. Rare combo."</blockquote>
+      <figcaption>— Sara Okafor, Head of Growth · Notion</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- STUDIO -->
+<section class="studio section" id="studio">
+  <div class="studio__grid">
+    <div class="studio__copy">
+      <p class="eyebrow reveal"><span>(06)</span> The studio</p>
+      <h2 class="reveal">A small team, on purpose.</h2>
+      <p class="reveal">Another Media is a creative studio of 14 directors, designers, editors, and strategists based in Los Angeles. We partner with a tight roster of brands each year so the work stays sharp, the relationships stay honest, and the calendar never sets the ceiling on craft.</p>
+      <ul class="studio__facts">
+        <li class="reveal"><span>Founded</span><b>2019, Los Angeles</b></li>
+        <li class="reveal"><span>Team</span><b>14 full-time</b></li>
+        <li class="reveal"><span>Recognition</span><b>D&amp;AD, Vimeo Staff Pick, ADC</b></li>
+        <li class="reveal"><span>Avg. partnership</span><b>2.6 years</b></li>
+      </ul>
+    </div>
+    <div class="studio__media reveal">
+      <img src="https://images.unsplash.com/photo-1581291518857-4e27b48ff24e?w=1200&q=70" alt="Inside the Another Media studio" loading="lazy" />
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact section" id="contact">
+  <p class="eyebrow reveal"><span>(07)</span> Start a project</p>
+  <h2 class="big reveal">
+    Have something <em>great</em> to make?
+    <a href="mailto:hello@anothermedia.example" class="contact__link">hello@anothermedia.example →</a>
+  </h2>
+
+  <div class="contact__grid">
+    <div class="reveal">
+      <h4>Studio</h4>
+      <p>1242 N Highland Ave<br/>Los Angeles, CA 90038</p>
+    </div>
+    <div class="reveal">
+      <h4>New business</h4>
+      <p><a href="mailto:hello@anothermedia.example">hello@anothermedia.example</a><br/>+1 (323) 555-0142</p>
+    </div>
+    <div class="reveal">
+      <h4>Follow</h4>
+      <p><a href="#">Instagram</a><br/><a href="#">Vimeo</a><br/><a href="#">LinkedIn</a></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer__top">
+    <div class="footer__big">Another <em>Media</em>.</div>
+  </div>
+  <div class="footer__bottom">
+    <span>© <span id="year"></span> Another Media, Inc.</span>
+    <span>Built in Los Angeles</span>
+    <a href="#top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
